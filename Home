@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Family Tree Simon Ambrose</title>
+
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+.page{
+    display:none;
+}
+
+.active{
+    display:block;
+}
+
+.box{
+    display:inline-block;
+    padding:20px;
+    margin:10px;
+    background:white;
+    border-radius:10px;
+    cursor:pointer;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+    padding:10px 20px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="home" class="page active">
+
+<h1>Simon Ambrose Family Tree</h1>
+
+<div class="box" onclick="showPage('mona')">
+Mona + Deglay
+</div>
+
+<div class="box" onclick="showPage('mary')">
+Mary + Fernando
+</div>
+
+<div class="box" onclick="showPage('charles')">
+Charles Jonathan
+</div>
+
+</div>
+
+<div id="mona" class="page">
+
+<h2>Mona + Deglay</h2>
+
+<p>👧 Arabelle Eve Deglay</p>
+
+<button onclick="showPage('home')">
+🏠 Home
+</button>
+
+</div>
+
+<div id="mary" class="page">
+
+<h2>Mary + Fernando</h2>
+
+<p>👧 Eleana Eliza Fernando</p>
+
+<button onclick="showPage('home')">
+🏠 Home
+</button>
+
+</div>
+
+<div id="charles" class="page">
+
+<h2>Charles Jonathan Ambrose</h2>
+
+<button onclick="showPage('home')">
+🏠 Home
+</button>
+
+</div>
+
+<script>
+
+function showPage(id){
+
+document.querySelectorAll('.page')
+.forEach(page=>page.classList.remove('active'));
+
+document.getElementById(id)
+.classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
